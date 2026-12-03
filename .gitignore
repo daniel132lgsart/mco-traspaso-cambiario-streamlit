@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Configuración local y secretos
+.streamlit/secrets.toml
+.env
+
+# Herramientas y sistemas operativos
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y registros
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
